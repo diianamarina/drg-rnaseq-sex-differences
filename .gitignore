@@ -1,0 +1,11 @@
+data/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+renv/library/
+renv/staging/
+# github_document preview (GitHub shows the .md instead)
+notebooks/*.html
+!notebooks/*.nb.html
